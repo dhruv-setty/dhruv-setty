@@ -1,12 +1,25 @@
 ### Dhruv Setty
 
-**IT Support & Identity Administration · Auckland, NZ**
+**Enterprise IT Service Desk, EUC & IAM Support Analyst · Auckland, NZ**
 
-Open to service desk, IT support and IAM/IGA roles in Auckland.
+Available for fixed-term and PAYE contract L1/L2 Service Desk, Desktop Support, and EUC Analyst opportunities across Auckland, Sydney, and Melbourne.
 
 #### About me
 
-Service desk and endpoint administration, built and tested in a home lab. I come from identity-sensitive roles: KYC and AML/CFT checks in retail banking, and patient identity reconciliation under the Health Information Privacy Code. I verify before I change anything, and I am building towards Identity and Access Management (IAM) and Identity Governance and Administration (IGA).
+IT Service Desk & Endpoint Support Analyst specialising in enterprise end-user computing, identity and access management (IAM), and structured ITSM operations.
+
+Experienced across core enterprise BAU and project-based support workflows:
+
+- Identity & Access Management (JML): End-to-end user provisioning, role-based access control (RBAC), offboarding, and credential administration across Active Directory, Entra ID, and Microsoft 365, governed by ticketed approval workflows.
+
+- Modern Workplace & Endpoint Management: Windows Autopilot zero-touch provisioning, Microsoft Intune compliance policies, device configuration profiles, BitLocker encryption, and non-compliant endpoint remediation.
+
+- Enterprise ITSM & SLA Delivery: Incident and service request triage, impact/urgency prioritisation, P1–P4 SLA management, structured L2 escalations, and operational reporting within ITIL-aligned frameworks (Cherwell).
+
+- Automation & Documentation: Maintaining standardised operational runbooks, SOPs, and administrative scripting (PowerShell, Bash, Python) to streamline repeatable BAU tasks and reduce resolution times.
+
+Core Technical Environment: Active Directory, Entra ID, Microsoft 365, Microsoft Intune, Windows Autopilot, BitLocker, Microsoft Defender, Cherwell ITSM, PowerShell, Bash, Python, GitHub Actions, ITIL.
+
 
 #### Home lab
 
